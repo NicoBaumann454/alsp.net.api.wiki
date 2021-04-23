@@ -1,6 +1,8 @@
 Welcome to the alsp.net.api wiki!
 
-1. How to importa a new model with the alps.net.api: 
+Getting started: 
+
+1. How to import a new model with the alps.net.api: 
 
  > 1. Create a new empty object of the OWLGraph class. This is the control class of the api. (See Step 1. in Picture 1.)
  > 2. Create a string list which contains the paths to all the owl files which should be passed (including the standard pass ont!). (See Step 2. in Picture 1.)
