@@ -23,4 +23,5 @@ Getting started:
 > 1. Use the constructor of the PassProcessModel class and create a new instance of the class. (See Step 1. in Picture 3.)
 > 2. Now you can create a new layer within the newly created model (Annotation: Even if you don't want to use layers, you have to create at least one). This can be done by using the addLayer(string label) method. (See Step 2. in Picture 3.)
 > 3. You now can use this layer to create all of the interaction describing components like the fully specified subjects. Exapmles are given underneath Step 3. in Picture 3.
+> 4. When you create a new fully specified subject, the library will automatically create the behavior of the given subject. Within this behavior you now can create all the behavior describing compontes like a do state etc. (See Step 4. in Picture 3.) 
 
