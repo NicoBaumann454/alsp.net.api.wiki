@@ -11,14 +11,18 @@ Getting started:
 
 > ![](https://github.com/NicoBaumann454/alsp.net.api/blob/master/creatingModels.PNG)
 
-2. How to export a model with the alps.net.api:
+2. Manipulation of the in-memory model and its elements:
+
+> 1. 
+
+3. How to export a model with the alps.net.api:
 
 > 1. Create the name given to the exported file (recommended would be to give the file the same name as the ID of the model which should be exported but conform to the file naming scheme of Windows). (See Step 1. in Picture 2.)
 > 2. Use the exportModell(PassProcessModel model, string filename) of the OWLGraph class (an instance has to already be created) and give the model which should be exported as the first parameter and the filename of the newly created file as the second. (See Step 2. in Picture 2.)
 
 > ![testing](https://github.com/NicoBaumann454/alsp.net.api/blob/master/exportingModels.PNG)
 
-3. How to create your own in-memory models with the alps.net.api: 
+4. How to create your own in-memory models with the alps.net.api: 
 
 > 1. Use the constructor of the PassProcessModel class and create a new instance of the class. (See Step 1. in Picture 3.)
 > 2. Now you can create a new layer within the newly created model (Annotation: Even if you don't want to use layers, you have to create at least one). This can be done by using the addLayer(string label) method. (See Step 2. in Picture 3.)
