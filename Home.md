@@ -4,10 +4,10 @@ Getting started:
 
 1. How to import a new model with the alps.net.api: 
 
- > 1. Create a new empty object of the OWLGraph class. This is the control class of the api. (See Step 1. in Picture 1.)
- > 2. Create a string list which contains the paths to all the owl files which should be parsed (including the standard pass ont!). (See Step 2. in Picture 1.)
- > 3. Now use the load(List<string> filepaths,  bool boolTree = true) method of the OWLGraph class where you use the already created list for the filepaths as an input (Annotation: The boolean boolTree just switches the creation of the inheritans tree on and off. Because it has a default value, this parameter can usually be ignored). (See Step 3. in Picture 1.)
- > 4. Now the load(List<string> filepaths,  bool boolTree = true) method returns a list containing all the newly created pass process models. Those can be saved in a new list as seen in the picture. (See Step 4. in Picture 1.)
+ > 1. Create a new empty object of the OWLGraph class. This is the control class of the api. (See Step 1. in Code 1.)
+ > 2. Create a string list which contains the paths to all the owl files which should be parsed (including the standard pass ont!). (See Step 2. in Code 1.)
+ > 3. Now use the load(List<string> filepaths,  bool boolTree = true) method of the OWLGraph class where you use the already created list for the filepaths as an input (Annotation: The boolean boolTree just switches the creation of the inheritans tree on and off. Because it has a default value, this parameter can usually be ignored). (See Step 3. in Code 1.)
+ > 4. Now the load(List<string> filepaths,  bool boolTree = true) method returns a list containing all the newly created pass process models. Those can be saved in a new list as seen in the picture. (See Step 4. in Code 1.)
 
 
             //Step 1.
@@ -34,7 +34,14 @@ Getting started:
 > 1. Create the name given to the exported file (recommended would be to give the file the same name as the ID of the model which should be exported but conform to the file naming scheme of Windows). (See Step 1. in Picture 2.)
 > 2. Use the exportModell(PassProcessModel model, string filename) of the OWLGraph class (an instance has to already be created) and give the model which should be exported as the first parameter and the filename of the newly created file as the second. (See Step 2. in Picture 2.)
 
-> ![testing](https://github.com/NicoBaumann454/alsp.net.api/blob/master/exportingModels.PNG)
+            //Step 0.
+            //OwlGraph owlGraph = new OwlGraph();
+
+            //Step 1.
+            string filename = models[0].getModelComponentID().Split('#')[1];
+
+            //Step 2. 
+            owlGraph.exportModell(models[0], filename);
 
 4. How to create your own in-memory models with the alps.net.api: 
 
