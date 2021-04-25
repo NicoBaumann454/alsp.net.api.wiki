@@ -12,7 +12,7 @@ Getting started:
 > ![](https://github.com/NicoBaumann454/alsp.net.api/blob/master/creatingModels.PNG)
 
 `
-            //Step 1.
+            
             OwlGraph owlGraph = new OwlGraph();
 
             //Step 2.
