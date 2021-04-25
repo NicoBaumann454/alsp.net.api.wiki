@@ -23,11 +23,10 @@ Getting started:
             List<PassProcessModel> models = owlGraph.load(path);
 
 
-
-
 2. Manipulation of the in-memory model and its elements:
 
-> 1. 
+> 1. After importing a new model, you can change each element and each attribute of the elements individually. To do that you can use the getAllElements() method which returns the dictionary with all the elements. 
+> 2. Now you can get diffenciate between each element within the dictionary by it's ID (which represents the Key of the Element) or by the object type (Annotation: you can freely change all the elements. ). 
 
 3. How to export a model with the alps.net.api:
 
@@ -49,6 +48,7 @@ Getting started:
 > 2. Now you can create a new layer within the newly created model (Annotation: Even if you don't want to use layers, you have to create at least one). This can be done by using the addLayer(string label) method. (See Step 2. in Code 4.)
 > 3. You now can use this layer to create all of the interaction describing components like the fully specified subjects. Exapmles are given underneath Step 3. in Code 4.
 > 4. When you create a new fully specified subject, the library will automatically create the behavior of the given subject. Within this behavior you now can create all the behavior describing compontes like a do state etc. (See Step 4. in Code 4.) 
+> 5. The last possibility is to delete an element. There you can use the delete function which is called like the object type.
 
             //Step 1.
             PassProcessModel passProcessModel = new PassProcessModel();
@@ -56,7 +56,7 @@ Getting started:
             //Step 2.
             passProcessModel.addLayer("defaultLayer");
 
-            //Step 3. (with examples of other subjects)
+            //Step 3./4. (with examples of other subjects)
             FullySpecifiedSubject fullySpecifiedSubject1 = passProcessModel.getModelLayer(0).addFullySpecifiedSubject("Subject", "This is a Subject");
             FullySpecifiedSubject fullySpecifiedSubject2 = passProcessModel.getModelLayer(0).addFullySpecifiedSubject("Subject");
 
@@ -70,3 +70,8 @@ Getting started:
             passProcessModel.getModelLayer(0).addMessageSpecification("helloWorld", "This will be a test");
             passProcessModel.getModelLayer(0).addMessageExchange("message", "This is a message", 
             passProcessModel.getModelLayer(0).getMessageSpecification(0), fullySpecifiedSubject1, fullySpecifiedSubject2);
+
+            //Step 5. 
+            ISendFunction sendFunction = passProcessModel.getModelLayer(0).GetFullySpecifiedSubject(0).getSubjectBehavior().addSendFunction("sendFunction", "Definition");
+
+            passProcessModel.getModelLayer(0).GetFullySpecifiedSubject(0).getSubjectBehavior().deleteSendFunction(sendFunction);
