@@ -12,7 +12,17 @@ Getting started:
 > ![](https://github.com/NicoBaumann454/alsp.net.api/blob/master/creatingModels.PNG)
 
 `
-public class testing
+            //Step 1.
+            OwlGraph owlGraph = new OwlGraph();
+
+            //Step 2.
+            List<string> path = new List<string>();
+            path.Add("D:/Studium KIT/Hiwi IMI KIT/standard_PASS_ont_v_1.0.0.owl");
+            path.Add("D:/Studium KIT/Hiwi IMI KIT/abstract-layered-pass-ont.owl");
+            path.Add("D:/Studium KIT/Hiwi IMI KIT/2016-06-20_Faller_-_AR-Mockup_Prozess-corrected.owl");
+
+            //Step 3./4.
+            List<PassProcessModel> models = owlGraph.load(path);
 `
 
 
