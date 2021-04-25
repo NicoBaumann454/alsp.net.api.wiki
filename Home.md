@@ -9,10 +9,8 @@ Getting started:
  > 3. Now use the load(List<string> filepaths,  bool boolTree = true) method of the OWLGraph class where you use the already created list for the filepaths as an input (Annotation: The boolean boolTree just switches the creation of the inheritans tree on and off. Because it has a default value, this parameter can usually be ignored). (See Step 3. in Picture 1.)
  > 4. Now the load(List<string> filepaths,  bool boolTree = true) method returns a list containing all the newly created pass process models. Those can be saved in a new list as seen in the picture. (See Step 4. in Picture 1.)
 
-> ![](https://github.com/NicoBaumann454/alsp.net.api/blob/master/creatingModels.PNG)
 
-`
-            
+            //Step 1.
             OwlGraph owlGraph = new OwlGraph();
 
             //Step 2.
@@ -23,7 +21,7 @@ Getting started:
 
             //Step 3./4.
             List<PassProcessModel> models = owlGraph.load(path);
-`
+
 
 
 
