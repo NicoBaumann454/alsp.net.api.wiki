@@ -29,6 +29,14 @@ Getting started:
 > 2. Now you can get diffenciate between each element within the dictionary by it's ID (which represents the Key of the Element) or by the object type (Annotation: you can freely change all the elements but you shouldn't change the ID of elements).
 > 3. If you now have the element you want to change, each element has set methods for each attribute which are given by the standard pass ontology (Annotation: If you want to add attributes which don't belong to the standart pass ontology, you can use the additionalAttribute and additionalAttributeType lists) 
 
+            //Example oh how to change any object property of any object within the library
+            SubjectDataDefinition subjectDataDefinition = new SubjectDataDefinition();
+
+            foreach (FullySpecifiedSubject i in models[0].getAllElements().OfType<FullySpecifiedSubject>())
+            {
+                i.setDataDefintion(subjectDataDefinition);
+            }
+
 3. How to export a model with the alps.net.api:
 
 > 1. Create the name given to the exported file (recommended would be to give the file the same name as the ID of the model which should be exported but conform to the file naming scheme of Windows). (See Step 1. in Code 3.)
