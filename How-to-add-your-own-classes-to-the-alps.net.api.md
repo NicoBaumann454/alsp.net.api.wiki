@@ -6,7 +6,7 @@
 
 and 
 
-     public override void completeObject(ref Dictionary<string, PASSProcessModelElement> allElements, ref List<string> tmp)
+     public override void completeObject(ref Dictionary<string,PASSProcessModelElement> allElements,ref List<string> tmp)
 
 and 
 
