@@ -1,3 +1,3 @@
-Welcome to the wiki of the alps.net.api: 
+Welcome to the alsp.net.api wiki!
 
-If you want to know how to use the API, please see the getting started page: 
+If you want to know how to use the API, please see the Getting Started page: 
