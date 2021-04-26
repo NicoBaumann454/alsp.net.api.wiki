@@ -12,4 +12,6 @@ and
 
     public override void exporting(bool last, string filename)
 
+If you want to see an example on how to write each of those classes, you can look at the Fully Specified Subject class. This is one of the main classes which uses nearly all of the functionality of the API
+
 2. The ExternalAccess class
