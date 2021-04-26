@@ -5,6 +5,7 @@
      public override void completeObject(ref Dictionary<string, PASSProcessModelElement> allElements, ref List<string> tmp)
 
 and 
+
      public override bool createInstance(List<string> attribute, List<string> attributeType)
 
 and 
